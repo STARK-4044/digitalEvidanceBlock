@@ -1,3 +1,13 @@
+node_modules/
+backend/data/
+backend/.env
+backend/src/contract/*.json
+blockchain/artifacts/
+blockchain/cache/
+blockchain/typechain-types/
+frontend/dist/
+
+# --- GitHub Node template ---
 # Logs
 logs
 *.log

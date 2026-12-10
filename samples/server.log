@@ -1,0 +1,5 @@
+2026-11-18 09:00:01 INFO login user=alice ip=10.0.0.5
+2026-11-18 09:00:15 INFO GET /reports
+2026-11-18 09:01:02 WARN failed login user=root ip=203.0.113.9
+2026-11-18 08:59:40 INFO login user=root ip=203.0.113.9
+2026-11-18 14:30:00 INFO logout user=alice

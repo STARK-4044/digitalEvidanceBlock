@@ -1,0 +1,15 @@
+{
+  "name": "evidence-chain",
+  "private": true,
+  "description": "Smart Digital Evidence Integrity Verification System (SHA-256 + Ethereum smart contract + encrypted IPFS/local storage + risk analysis)",
+  "scripts": {
+    "setup": "npm install --prefix blockchain && npm install --prefix backend && npm install --prefix frontend",
+    "chain": "npm run node --prefix blockchain",
+    "deploy": "npm run deploy --prefix blockchain",
+    "test:contract": "npm test --prefix blockchain",
+    "backend": "npm start --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "reset": "node -e \"require('fs').rmSync('backend/data',{recursive:true,force:true});console.log('Off-chain data cleared. Restart the chain and redeploy.')\""
+  }
+}
